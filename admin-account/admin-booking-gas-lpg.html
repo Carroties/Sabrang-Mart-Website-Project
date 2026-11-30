@@ -5,22 +5,26 @@
     <meta charset="UTF-8"/>
     <meta name="viewport" content="width=device-width", inital-scale="1.0"/>
     <title>Sabrang Mart Website</title>
-    <script src="app.js" defer></script>
-    <link rel="stylesheet" href="SM_Web.css">
+    <script src="../js/admin-lpg.js" defer></script>
+    <link rel="stylesheet" href="../css/SM_Web.css">
 </head>
 
 <body>
     <div class="navbar">
         <a href="index.html">
-            <img src="gambar/logo-sabrang-mart.png" width="200" height="100" alt="SABRANG MART Logo"/>
+            <img src="../gambar/logo-sabrang-mart.png" width="200" height="100" alt="Logo Sabrang Mart"/>
         </a>
 
         <div class="navbar-links">
             <a href="login.html">
-                <img src="gambar/log-in.png" width="100">
+                <button class="interactive-btn">
+                    LOG IN
+                </button>
             </a>
             <a href="signup.html">
-                <img src="gambar/sign-up.png" width="100">
+                <button class="interactive-btn">
+                    SIGN UP
+                </button>
             </a>
         </div>
     </div>
@@ -28,10 +32,12 @@
     <div class="content">
         <div class="hero-section" id="service">
             <div class="text-hero-section">
+                <h1>Stok Gas LPG</h1>
                 <p>
-                    <h1>Stok Gas LPG</h1> 
-                    Test
-                </p>
+                    Available Stock: <strong id="stock-count">5</strong>
+                </p> 
+                <button id="add-btn">+ Add 1</button>
+                <button id="remove-btn">- Remove 1</button>
             </div>
         </div>
     </div>
